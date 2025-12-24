@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\views\\products\\partial_itemsbycateid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\views\\products\\partial_itemsbycateid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\views\\products\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\views\\products\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\areas\\admin\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\areas\\admin\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|c:\\users\\admin\\desktop\\banhangthoitrangmvc\\banhangthoitrangmvc\\banhangthoitrangmvc\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC14D2F-57D7-4659-A9D8-5244C7D935AE}|BanHangThoiTrangMVC\\BanHangThoiTrangMVC.csproj|solutionrelative:banhangthoitrangmvc\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:01:18.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\ArticleController.cs",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Controllers\\ArticleController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\ArticleController.cs",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Controllers\\ArticleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:01:17.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:01:08.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T03:01:02.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T02:59:35.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T02:59:13.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:59:10.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAEkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T02:52:59.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Partial_ItemsByCateId.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Products\\Partial_ItemsByCateId.cshtml",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Views\\Products\\Partial_ItemsByCateId.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Products\\Partial_ItemsByCateId.cshtml",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Views\\Products\\Partial_ItemsByCateId.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T02:53:16.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:51:41.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Products\\Detail.cshtml",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Views\\Products\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Views\\Products\\Detail.cshtml",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Views\\Products\\Detail.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAIYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T02:51:15.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Areas\\Admin\\Views\\News\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Areas\\Admin\\Views\\News\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Areas\\Admin\\Views\\News\\Index.cshtml",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Areas\\Admin\\Views\\News\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAEUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T02:43:25.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Models\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "BanHangThoiTrangMVC\\Models\\AccountViewModels.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\BanHangThoiTrangMVC\\Models\\AccountViewModels.cs",
+              "RelativeToolTip": "BanHangThoiTrangMVC\\Models\\AccountViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T01:57:31.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

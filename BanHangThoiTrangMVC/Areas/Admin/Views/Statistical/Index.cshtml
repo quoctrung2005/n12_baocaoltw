@@ -1,0 +1,161 @@
+﻿@{
+    ViewBag.Title = "Thống kê doanh thu";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<section class="content-header">
+    <div class="container-fluid">
+        <div class="row mb-2">
+            <div class="col-sm-6">
+                <h1 class="m-0 text-dark"><i class="fas fa-chart-line mr-2"></i>Báo cáo doanh thu</h1>
+            </div>
+            <div class="col-sm-6 text-right">
+                <ol class="breadcrumb float-sm-right">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item active">Thống kê</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content">
+    <div class="card card-primary card-outline shadow-sm">
+        <div class="card-header">
+            <h3 class="card-title font-weight-bold">Dữ liệu doanh thu & lợi nhuận</h3>
+            <div class="card-tools">
+                <button type="button" class="btn btn-tool" data-card-widget="collapse"><i class="fas fa-minus"></i></button>
+            </div>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <div class="chart-container" style="position: relative; height:350px;">
+                        <canvas id="barChart"></canvas>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="table-responsive" style="max-height: 350px;">
+                        <table class="table table-sm table-hover table-bordered">
+                            <thead class="thead-light">
+                                <tr class="text-center">
+                                    <th>#</th>
+                                    <th>Ngày</th>
+                                    <th>Doanh thu</th>
+                                    <th>Lợi nhuận</th>
+                                </tr>
+                            </thead>
+                            <tbody id="load_data">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer text-muted text-sm">
+            <i class="fas fa-sync-alt mr-1"></i> Dữ liệu được cập nhật tự động từ hệ thống.
+        </div>
+    </div>
+    </aside>
+    @section scripts{
+        <script src="~/Content/assets/plugins/moment/moment.min.js"></script>
+        <script src="~/Content/clients/plugins/chart.js/Chart.min.js"></script>
+
+        <script>
+            $(function () {
+                // Khởi chạy lấy dữ liệu ngay khi trang tải xong
+                loadStatisticalData();
+            });
+
+            function loadStatisticalData() {
+                $.ajax({
+                    url: '/Statistical/GetStatistical',
+                    type: 'GET',
+                    data: { fromDate: '', toDate: '' },
+                    success: function (rs) {
+                        if (rs && rs.Data) {
+                            renderChart(rs.Data);
+                            renderTable(rs.Data);
+                        } else {
+                            $('#load_data').html('<tr><td colspan="4" class="text-center">Không có dữ liệu</td></tr>');
+                        }
+                    },
+                    error: function () {
+                        console.error("Lỗi khi tải dữ liệu thống kê.");
+                    }
+                });
+            }
+
+            function renderChart(data) {
+                var labels = [];
+                var doanhThu = [];
+                var loiNhuan = [];
+
+                $.each(data, function (i, item) {
+                    labels.push(moment(item.Date).format('DD/MM'));
+                    doanhThu.push(item.DoanhThu);
+                    loiNhuan.push(item.LoiNhuan);
+                });
+
+                var ctx = $('#barChart').get(0).getContext('2d');
+                new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: labels,
+                        datasets: [
+                            {
+                                label: 'Doanh thu',
+                                backgroundColor: 'rgba(210, 214, 222, 1)',
+                                borderColor: 'rgba(210, 214, 222, 1)',
+                                data: doanhThu
+                            },
+                            {
+                                label: 'Lợi nhuận',
+                                backgroundColor: 'rgba(60,141,188,0.9)',
+                                borderColor: 'rgba(60,141,188,0.8)',
+                                data: loiNhuan
+                            }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            yAxes: [{
+                                ticks: {
+                                    beginAtZero: true,
+                                    // Định dạng số trục Y (Thêm đ)
+                                    callback: function (value) { return value.toLocaleString('vi-VN') + ' đ'; }
+                                }
+                            }]
+                        },
+                        tooltips: {
+                            callbacks: {
+                                label: function (tooltipItem, data) {
+                                    return data.datasets[tooltipItem.datasetIndex].label + ": " + tooltipItem.yLabel.toLocaleString('vi-VN') + " đ";
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            function renderTable(data) {
+                var strHtml = "";
+                $.each(data, function (i, item) {
+                    var strDate = moment(item.Date).format('DD/MM/YYYY');
+                    // Định dạng tiền tệ VNĐ
+                    var dt = item.DoanhThu.toLocaleString('vi-VN');
+                    var ln = item.LoiNhuan.toLocaleString('vi-VN');
+
+                    strHtml += `<tr class="text-center">
+                                        <td>${i + 1}</td>
+                                        <td>${strDate}</td>
+                                        <td class="text-right text-primary font-weight-bold">${dt}đ</td>
+                                        <td class="text-right text-success font-weight-bold">${ln}đ</td>
+                                    </tr>`;
+                });
+                $('#load_data').html(strHtml);
+            }
+        </script>
+    }
