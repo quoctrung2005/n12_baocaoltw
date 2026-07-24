@@ -150,31 +150,6 @@ AdminLTE
 
 Giao diện trang quản trị
 
-📁 Cấu trúc dự án
-
-n12_baocaoltw/
-│
-├── BanHangThoiTrangMVC.sln
-├── BanHangThoiTrangMVC.bak
-├── proc sp_Thongke.sql
-│
-├── BanHangThoiTrangMVC/
-│   ├── Areas/
-│   │   └── Admin/
-│   │       ├── Controllers/
-│   │       └── Views/
-│   │
-│   ├── Controllers/
-│   ├── Models/
-│   ├── Views/
-│   ├── Content/
-│   ├── Scripts/
-│   ├── App_Start/
-│   ├── Web.config
-│   └── packages.config
-│
-├── AdminLTE-master/
-└── coloshop-master/
 
 🚀 Hướng dẫn cài đặt
 
