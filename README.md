@@ -287,7 +287,6 @@ Update-Package -Reinstall
 ## Thành viên
 
 - **Nguyễn Quốc Trung**
-- **Võ Huỳnh Duy**
 - **Nhóm 12 – Học phần Lập trình Web**
 
 ---
